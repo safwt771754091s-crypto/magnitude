@@ -6,7 +6,7 @@ dependencies = [
   "mlx==0.32.2",
   "mlx-lm==0.31.3",
   "mlx-vlm==0.6.17",
-  "transformers==5.16.1",
+  "transformers==5.25.0",
   "torch>=2.7,<3",
   "torchvision>=0.22,<1",
   "httpx==0.28.1",
